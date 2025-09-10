@@ -1,0 +1,114 @@
+/* Your CSS here. */
+:root {
+  --bg: #0b1020;
+  --bg-accent: #111736;
+  --card: #161b3b;
+  --text: #e7ecff;
+  --muted: #a8b1d8;
+  --accent: #8aa4ff;
+  --ring: rgba(138,164,255,0.55);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(1200px 600px at 80% -10%, #1c2350 0, transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, #12183e 0, transparent 60%),
+    var(--bg);
+}
+
+/* Align the card dead-center on the page */
+.page {
+  min-height: 100%;
+  display: flex;                /* ← alignment requirement */
+  align-items: center;          /* vertical center */
+  justify-content: center;      /* horizontal center */
+  padding: 2rem;
+}
+
+.card {
+  width: min(92vw, 560px);
+  background: linear-gradient(180deg, var(--card), var(--bg-accent));
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow:
+    0 20px 60px rgba(0,0,0,.35),
+    0 0 0 1px rgba(255,255,255,.04) inset;
+  text-align: center;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:focus-within {
+  outline: 2px solid var(--ring);
+  outline-offset: 6px;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  display: inline-block;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,.12);
+  box-shadow: 0 8px 24px rgba(0,0,0,.45);
+}
+
+h1 {
+  margin: 1rem 0 .25rem;
+  font-size: clamp(1.5rem, 2vw + 1rem, 2.2rem);
+}
+
+.role {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: .2px;
+}
+
+.bio {
+  margin: 0 auto 1.25rem;
+  max-width: 45ch;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.links {
+  display: flex;                /* alignment within nav */
+  justify-content: center;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+
+.links a {
+  text-decoration: none;
+  color: var(--text);
+  background: #222a59;
+  padding: .6rem .9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.08);
+  transition: transform .15s ease, background .15s ease, border-color .15s ease;
+}
+
+.links a:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+.links a:hover {
+  background: #2a3471;
+  border-color: rgba(255,255,255,.18);
+  transform: translateY(-1px);
+}
+
+.credit {
+  margin-top: 1rem;
+  text-align: center;
+  color: #93a0d7;
+  font-size: .875rem;
+  opacity: .9;
+}

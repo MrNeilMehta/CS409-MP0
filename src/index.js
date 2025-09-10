@@ -1,2 +1,2 @@
-require('./css/main.css');
+require('./css/styles.css');
 require('./js/index.js');
