@@ -22,12 +22,11 @@ html, body {
     var(--bg);
 }
 
-/* Align the card dead-center on the page */
 .page {
   min-height: 100%;
-  display: flex;                /* ← alignment requirement */
-  align-items: center;          /* vertical center */
-  justify-content: center;      /* horizontal center */
+  display: flex;              
+  align-items: center;     
+  justify-content: center;    
   padding: 2rem;
 }
 
@@ -78,7 +77,7 @@ h1 {
 }
 
 .links {
-  display: flex;                /* alignment within nav */
+  display: flex; 
   justify-content: center;
   gap: .75rem;
   flex-wrap: wrap;
